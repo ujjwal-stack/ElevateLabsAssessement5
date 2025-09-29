@@ -12,7 +12,6 @@ A comprehensive Java-based banking system that simulates real-world banking oper
 - [Usage Guide](#-usage-guide)
 - [Technical Details](#-technical-details)
 - [Screenshots](#-screenshots)
-- [Future Enhancements](#-future-enhancements)
 - [Developer](#-developer)
 - [License](#-license)
 - [Contributing](#-contributing)
